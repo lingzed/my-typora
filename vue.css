@@ -71,6 +71,12 @@ h6 {
     cursor: text;
 }
 
+/* 所有 h1 默认有上边距 */
+h1 {
+    margin-top: 30px !important;
+    margin-bottom: 19px !important;
+}
+
 h1:hover a.anchor,
 h2:hover a.anchor,
 h3:hover a.anchor,
@@ -116,7 +122,7 @@ h3 a {
 }
 
 h1 {
-    padding-bottom: .4rem;
+    /*padding-bottom: .4rem;*/
     font-size: 2.2rem;
     line-height: 1.3;
 }
@@ -124,15 +130,15 @@ h1 {
 h2 {
     font-size: 1.75rem;
     line-height: 1.225;
-    margin: 35px 0 15px;
-    padding-bottom: 0.5em;
+    margin: 25px 0 18px;
+    /*padding-bottom: 0.5em;*/
     border-bottom: 1px solid #ddd;
 }
 
 h3 {
     font-size: 1.4rem;
     line-height: 1.43;
-    margin: 20px 0 7px;
+    margin: 20px 0 17px;
 }
 
 h4 {
@@ -489,36 +495,48 @@ footer {
 .md-alert.md-alert-note {
     background-color: #f0f5ff  !important;       /* 浅蓝偏灰背景 */
     border-left: 4px solid #1890ff !important;  /* 左侧深蓝 */
-    padding-top: 1px;
-    padding-bottom: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .md-alert.md-alert-tip {
     background-color: #e6f7ff !important;   /* 背景颜色 */
     border-left: 4px solid #42b983 !important; /* 左侧绿条 */
-    padding-top: 1px;
-    padding-bottom: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .md-alert.md-alert-caution {
     background-color: #fff1f0 !important;       
     border-left: 4px solid #f5222d !important;  
-    padding-top: 1px;
-    padding-bottom: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .md-alert.md-alert-important {
     background-color: #f5f0ff !important;       /* 浅紫背景 */
     border-left: 4px solid #722ed1 !important;  /* 左侧紫色 */
-    padding-top: 1px;
-    padding-bottom: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 .md-alert.md-alert-warning {
     background-color: #fff7e6 !important;       /* 浅橙背景 */
     border-left: 4px solid #fa8c16 !important;  /* 左侧橙色 */
-    padding-top: 1px;
-    padding-bottom: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.md-alert > .md-end-block {
+    margin: 5px 0;
+}
+
+.md-alert > .md-end-block:first-child {
+    margin: 0 0 10px 0;
+}
+
+.md-alert > ul.ul-list {
+    margin: 10px 0 0 0;
 }
 
 
@@ -581,5 +599,4 @@ footer {
 #write h2 {
     border-bottom: none !important;
 }
-
 
